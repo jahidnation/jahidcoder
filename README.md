@@ -151,56 +151,57 @@
 
 
 
+
 <!-- BEGIN VID -->
 <table align="center">
   <tr>
     <td valign="top">
-      <a href="https://www.youtube.com/watch?v=ItV33CFynWI" target="_blank">
+      <a href="https://www.youtube.com/watch?v=6esLwYuP-3Y" target="_blank">
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=ItV33CFynWI&title=FCC+authorizes+SpaceX+to+deploy+1+million+satellites+for+AI+data+centers&lang=en&timestamp=1795812675&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=720">
-          <img src="https://ytcards.demolab.com/?id=ItV33CFynWI&title=FCC+authorizes+SpaceX+to+deploy+1+million+satellites+for+AI+data+centers&lang=en&timestamp=1795812675&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=720" alt="FCC authorizes SpaceX to deploy 1 million satellites for AI data centers" title="FCC authorizes SpaceX to deploy 1 million satellites for AI data centers">
+          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=6esLwYuP-3Y&title=Can+Humanity+Survive+What+Just+Happened+In+AI+Without+Immediate+Action%3F&lang=en&timestamp=1795875238&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=3117">
+          <img src="https://ytcards.demolab.com/?id=6esLwYuP-3Y&title=Can+Humanity+Survive+What+Just+Happened+In+AI+Without+Immediate+Action%3F&lang=en&timestamp=1795875238&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=3117" alt="Can Humanity Survive What Just Happened In AI Without Immediate Action?" title="Can Humanity Survive What Just Happened In AI Without Immediate Action?">
         </picture>
       </a>
     </td>
     <td valign="top">
-      <a href="https://www.youtube.com/watch?v=5PBGnASz_DQ" target="_blank">
+      <a href="https://www.youtube.com/watch?v=T3HI3a0BTCA" target="_blank">
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=5PBGnASz_DQ&title=The+AI+Singularity+May+Have+Already+Started%E2%80%A6&lang=en&timestamp=1795794675&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=612">
-          <img src="https://ytcards.demolab.com/?id=5PBGnASz_DQ&title=The+AI+Singularity+May+Have+Already+Started%E2%80%A6&lang=en&timestamp=1795794675&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=612" alt="The AI Singularity May Have Already Started…" title="The AI Singularity May Have Already Started…">
+          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=T3HI3a0BTCA&title=Autonomous+weapons+are+here.+Can+we+control+them%3F+%7C+BBC+News&lang=en&timestamp=1795868038&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=929">
+          <img src="https://ytcards.demolab.com/?id=T3HI3a0BTCA&title=Autonomous+weapons+are+here.+Can+we+control+them%3F+%7C+BBC+News&lang=en&timestamp=1795868038&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=929" alt="Autonomous weapons are here. Can we control them? | BBC News" title="Autonomous weapons are here. Can we control them? | BBC News">
         </picture>
       </a>
     </td>
     <td valign="top">
-      <a href="https://www.youtube.com/watch?v=GCkUcv9ZarI" target="_blank">
+      <a href="https://www.youtube.com/watch?v=0AvwrGYlG_M" target="_blank">
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=GCkUcv9ZarI&title=They+Just+Banned+Your+Home+Computers.&lang=en&timestamp=1795791075&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=942">
-          <img src="https://ytcards.demolab.com/?id=GCkUcv9ZarI&title=They+Just+Banned+Your+Home+Computers.&lang=en&timestamp=1795791075&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=942" alt="They Just Banned Your Home Computers." title="They Just Banned Your Home Computers.">
+          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=0AvwrGYlG_M&title=Anthropic+to+%27CURE+EVERYTHING%27+in+5+to+10+Years&lang=en&timestamp=1795889638&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=1576">
+          <img src="https://ytcards.demolab.com/?id=0AvwrGYlG_M&title=Anthropic+to+%27CURE+EVERYTHING%27+in+5+to+10+Years&lang=en&timestamp=1795889638&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=1576" alt="Anthropic to 'CURE EVERYTHING' in 5 to 10 Years" title="Anthropic to 'CURE EVERYTHING' in 5 to 10 Years">
         </picture>
       </a>
     </td>
   </tr>
   <tr>
     <td valign="top">
-      <a href="https://www.youtube.com/watch?v=VHsi0G2g4GY" target="_blank">
+      <a href="https://www.youtube.com/watch?v=svdww-tW3Ys" target="_blank">
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=VHsi0G2g4GY&title=AI+Summits+The+Mount+Everest+Of+Math+%7C+World+Science+Festival&lang=en&timestamp=1795827075&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=2419">
-          <img src="https://ytcards.demolab.com/?id=VHsi0G2g4GY&title=AI+Summits+The+Mount+Everest+Of+Math+%7C+World+Science+Festival&lang=en&timestamp=1795827075&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=2419" alt="AI Summits The Mount Everest Of Math | World Science Festival" title="AI Summits The Mount Everest Of Math | World Science Festival">
+          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=svdww-tW3Ys&title=David+Sinclair%E2%80%99s+Longevity+Update%3A+Aging+Reversed+in+Humans%2C+Cancer+Cure%2C+and+AI+Drug+Discovery+%23317&lang=en&timestamp=1795882438&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=7406">
+          <img src="https://ytcards.demolab.com/?id=svdww-tW3Ys&title=David+Sinclair%E2%80%99s+Longevity+Update%3A+Aging+Reversed+in+Humans%2C+Cancer+Cure%2C+and+AI+Drug+Discovery+%23317&lang=en&timestamp=1795882438&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=7406" alt="David Sinclair’s Longevity Update: Aging Reversed in Humans, Cancer Cure, and AI Drug Discovery #317" title="David Sinclair’s Longevity Update: Aging Reversed in Humans, Cancer Cure, and AI Drug Discovery #317">
         </picture>
       </a>
     </td>
     <td valign="top">
-      <a href="https://www.youtube.com/watch?v=nRC4h_jKC2Y" target="_blank">
+      <a href="https://www.youtube.com/watch?v=AxGVFK1yZCc" target="_blank">
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=nRC4h_jKC2Y&title=Elon+Musk+Just+Took+the+AI+War+Into+Outer+Space&lang=en&timestamp=1795809075&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=568">
-          <img src="https://ytcards.demolab.com/?id=nRC4h_jKC2Y&title=Elon+Musk+Just+Took+the+AI+War+Into+Outer+Space&lang=en&timestamp=1795809075&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=568" alt="Elon Musk Just Took the AI War Into Outer Space" title="Elon Musk Just Took the AI War Into Outer Space">
+          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=AxGVFK1yZCc&title=Anthropic+Just+Got+Exposed+For+Sabotaging+Claude...+It%27s+Far+More+Powerful&lang=en&timestamp=1795907638&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=900">
+          <img src="https://ytcards.demolab.com/?id=AxGVFK1yZCc&title=Anthropic+Just+Got+Exposed+For+Sabotaging+Claude...+It%27s+Far+More+Powerful&lang=en&timestamp=1795907638&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=900" alt="Anthropic Just Got Exposed For Sabotaging Claude... It's Far More Powerful" title="Anthropic Just Got Exposed For Sabotaging Claude... It's Far More Powerful">
         </picture>
       </a>
     </td>
     <td valign="top">
-      <a href="https://www.youtube.com/watch?v=LH2AmO7PYfI" target="_blank">
+      <a href="https://www.youtube.com/watch?v=Ed0B3PQ9pP0" target="_blank">
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=LH2AmO7PYfI&title=AI+Agents+Can+HACK+U.S.+Military+Systems+%26+Trigger+a+Nuclear+War%3F%21&lang=en&timestamp=1795787475&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=1236">
-          <img src="https://ytcards.demolab.com/?id=LH2AmO7PYfI&title=AI+Agents+Can+HACK+U.S.+Military+Systems+%26+Trigger+a+Nuclear+War%3F%21&lang=en&timestamp=1795787475&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=1236" alt="AI Agents Can HACK U.S. Military Systems & Trigger a Nuclear War?!" title="AI Agents Can HACK U.S. Military Systems & Trigger a Nuclear War?!">
+          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=Ed0B3PQ9pP0&title=AI+Predictions+That+Became+Disturbingly+Accurate&lang=en&timestamp=1795882438&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=536">
+          <img src="https://ytcards.demolab.com/?id=Ed0B3PQ9pP0&title=AI+Predictions+That+Became+Disturbingly+Accurate&lang=en&timestamp=1795882438&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=536" alt="AI Predictions That Became Disturbingly Accurate" title="AI Predictions That Became Disturbingly Accurate">
         </picture>
       </a>
     </td>
