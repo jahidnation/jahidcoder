@@ -152,56 +152,57 @@
 
 
 
+
 <!-- BEGIN VID -->
 <table align="center">
   <tr>
     <td valign="top">
-      <a href="https://www.youtube.com/watch?v=6esLwYuP-3Y" target="_blank">
+      <a href="https://www.youtube.com/watch?v=YrnFimwe84I" target="_blank">
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=6esLwYuP-3Y&title=Can+Humanity+Survive+What+Just+Happened+In+AI+Without+Immediate+Action%3F&lang=en&timestamp=1795875238&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=3117">
-          <img src="https://ytcards.demolab.com/?id=6esLwYuP-3Y&title=Can+Humanity+Survive+What+Just+Happened+In+AI+Without+Immediate+Action%3F&lang=en&timestamp=1795875238&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=3117" alt="Can Humanity Survive What Just Happened In AI Without Immediate Action?" title="Can Humanity Survive What Just Happened In AI Without Immediate Action?">
+          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=YrnFimwe84I&title=Did+AI+Just+Solve+Quantum+Gravity%3F&lang=en&timestamp=1795971252&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=360">
+          <img src="https://ytcards.demolab.com/?id=YrnFimwe84I&title=Did+AI+Just+Solve+Quantum+Gravity%3F&lang=en&timestamp=1795971252&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=360" alt="Did AI Just Solve Quantum Gravity?" title="Did AI Just Solve Quantum Gravity?">
         </picture>
       </a>
     </td>
     <td valign="top">
-      <a href="https://www.youtube.com/watch?v=T3HI3a0BTCA" target="_blank">
+      <a href="https://www.youtube.com/watch?v=VQSUiBmQkOY" target="_blank">
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=T3HI3a0BTCA&title=Autonomous+weapons+are+here.+Can+we+control+them%3F+%7C+BBC+News&lang=en&timestamp=1795868038&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=929">
-          <img src="https://ytcards.demolab.com/?id=T3HI3a0BTCA&title=Autonomous+weapons+are+here.+Can+we+control+them%3F+%7C+BBC+News&lang=en&timestamp=1795868038&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=929" alt="Autonomous weapons are here. Can we control them? | BBC News" title="Autonomous weapons are here. Can we control them? | BBC News">
+          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=VQSUiBmQkOY&title=Why+Scientists+Want+AI+to+Fear+Death+and+Why+That+Could+Backfire&lang=en&timestamp=1795953252&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=323">
+          <img src="https://ytcards.demolab.com/?id=VQSUiBmQkOY&title=Why+Scientists+Want+AI+to+Fear+Death+and+Why+That+Could+Backfire&lang=en&timestamp=1795953252&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=323" alt="Why Scientists Want AI to Fear Death and Why That Could Backfire" title="Why Scientists Want AI to Fear Death and Why That Could Backfire">
         </picture>
       </a>
     </td>
     <td valign="top">
-      <a href="https://www.youtube.com/watch?v=0AvwrGYlG_M" target="_blank">
+      <a href="https://www.youtube.com/watch?v=CLn76c8ESq4" target="_blank">
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=0AvwrGYlG_M&title=Anthropic+to+%27CURE+EVERYTHING%27+in+5+to+10+Years&lang=en&timestamp=1795889638&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=1576">
-          <img src="https://ytcards.demolab.com/?id=0AvwrGYlG_M&title=Anthropic+to+%27CURE+EVERYTHING%27+in+5+to+10+Years&lang=en&timestamp=1795889638&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=1576" alt="Anthropic to 'CURE EVERYTHING' in 5 to 10 Years" title="Anthropic to 'CURE EVERYTHING' in 5 to 10 Years">
+          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=CLn76c8ESq4&title=All+AI+Concepts+in+One+Video+%28Animated%29+%7C+Zero+to+Transformers+%26+LLMs&lang=en&timestamp=1795978452&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=3381">
+          <img src="https://ytcards.demolab.com/?id=CLn76c8ESq4&title=All+AI+Concepts+in+One+Video+%28Animated%29+%7C+Zero+to+Transformers+%26+LLMs&lang=en&timestamp=1795978452&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=3381" alt="All AI Concepts in One Video (Animated) | Zero to Transformers & LLMs" title="All AI Concepts in One Video (Animated) | Zero to Transformers & LLMs">
         </picture>
       </a>
     </td>
   </tr>
   <tr>
     <td valign="top">
-      <a href="https://www.youtube.com/watch?v=svdww-tW3Ys" target="_blank">
+      <a href="https://www.youtube.com/watch?v=v6C7r98D6Eo" target="_blank">
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=svdww-tW3Ys&title=David+Sinclair%E2%80%99s+Longevity+Update%3A+Aging+Reversed+in+Humans%2C+Cancer+Cure%2C+and+AI+Drug+Discovery+%23317&lang=en&timestamp=1795882438&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=7406">
-          <img src="https://ytcards.demolab.com/?id=svdww-tW3Ys&title=David+Sinclair%E2%80%99s+Longevity+Update%3A+Aging+Reversed+in+Humans%2C+Cancer+Cure%2C+and+AI+Drug+Discovery+%23317&lang=en&timestamp=1795882438&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=7406" alt="David Sinclair’s Longevity Update: Aging Reversed in Humans, Cancer Cure, and AI Drug Discovery #317" title="David Sinclair’s Longevity Update: Aging Reversed in Humans, Cancer Cure, and AI Drug Discovery #317">
+          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=v6C7r98D6Eo&title=If+AI+Does+the+Work%2C+What+Are+Developers+Paid+For%3F&lang=en&timestamp=1795985652&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=749">
+          <img src="https://ytcards.demolab.com/?id=v6C7r98D6Eo&title=If+AI+Does+the+Work%2C+What+Are+Developers+Paid+For%3F&lang=en&timestamp=1795985652&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=749" alt="If AI Does the Work, What Are Developers Paid For?" title="If AI Does the Work, What Are Developers Paid For?">
         </picture>
       </a>
     </td>
     <td valign="top">
-      <a href="https://www.youtube.com/watch?v=AxGVFK1yZCc" target="_blank">
+      <a href="https://www.youtube.com/watch?v=LwDDgeSQbkw" target="_blank">
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=AxGVFK1yZCc&title=Anthropic+Just+Got+Exposed+For+Sabotaging+Claude...+It%27s+Far+More+Powerful&lang=en&timestamp=1795907638&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=900">
-          <img src="https://ytcards.demolab.com/?id=AxGVFK1yZCc&title=Anthropic+Just+Got+Exposed+For+Sabotaging+Claude...+It%27s+Far+More+Powerful&lang=en&timestamp=1795907638&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=900" alt="Anthropic Just Got Exposed For Sabotaging Claude... It's Far More Powerful" title="Anthropic Just Got Exposed For Sabotaging Claude... It's Far More Powerful">
+          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=LwDDgeSQbkw&title=AI+Expert+Stuart+Russell+Explains+Basics+Of+Artificial+Intelligence+and+AGI+%7C+HTLS+2026&lang=en&timestamp=1795964052&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=323">
+          <img src="https://ytcards.demolab.com/?id=LwDDgeSQbkw&title=AI+Expert+Stuart+Russell+Explains+Basics+Of+Artificial+Intelligence+and+AGI+%7C+HTLS+2026&lang=en&timestamp=1795964052&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=323" alt="AI Expert Stuart Russell Explains Basics Of Artificial Intelligence and AGI | HTLS 2026" title="AI Expert Stuart Russell Explains Basics Of Artificial Intelligence and AGI | HTLS 2026">
         </picture>
       </a>
     </td>
     <td valign="top">
-      <a href="https://www.youtube.com/watch?v=Ed0B3PQ9pP0" target="_blank">
+      <a href="https://www.youtube.com/watch?v=MzJrgoy-yvg" target="_blank">
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=Ed0B3PQ9pP0&title=AI+Predictions+That+Became+Disturbingly+Accurate&lang=en&timestamp=1795882438&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=536">
-          <img src="https://ytcards.demolab.com/?id=Ed0B3PQ9pP0&title=AI+Predictions+That+Became+Disturbingly+Accurate&lang=en&timestamp=1795882438&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=536" alt="AI Predictions That Became Disturbingly Accurate" title="AI Predictions That Became Disturbingly Accurate">
+          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=MzJrgoy-yvg&title=Bank+of+England+Financial+Crisis+Warning&lang=en&timestamp=1795967652&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=792">
+          <img src="https://ytcards.demolab.com/?id=MzJrgoy-yvg&title=Bank+of+England+Financial+Crisis+Warning&lang=en&timestamp=1795967652&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=792" alt="Bank of England Financial Crisis Warning" title="Bank of England Financial Crisis Warning">
         </picture>
       </a>
     </td>
