@@ -153,56 +153,57 @@
 
 
 
+
 <!-- BEGIN VID -->
 <table align="center">
   <tr>
     <td valign="top">
-      <a href="https://www.youtube.com/watch?v=YrnFimwe84I" target="_blank">
+      <a href="https://www.youtube.com/watch?v=ivRHfOZ6soM" target="_blank">
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=YrnFimwe84I&title=Did+AI+Just+Solve+Quantum+Gravity%3F&lang=en&timestamp=1795971252&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=360">
-          <img src="https://ytcards.demolab.com/?id=YrnFimwe84I&title=Did+AI+Just+Solve+Quantum+Gravity%3F&lang=en&timestamp=1795971252&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=360" alt="Did AI Just Solve Quantum Gravity?" title="Did AI Just Solve Quantum Gravity?">
+          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=ivRHfOZ6soM&title=AI+Expert+WARNS%3A+%2290%25+Chance+This+Kills+Everybody%22&lang=en&timestamp=1796157558&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=1157">
+          <img src="https://ytcards.demolab.com/?id=ivRHfOZ6soM&title=AI+Expert+WARNS%3A+%2290%25+Chance+This+Kills+Everybody%22&lang=en&timestamp=1796157558&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=1157" alt="AI Expert WARNS: &quot;90% Chance This Kills Everybody&quot;" title="AI Expert WARNS: &quot;90% Chance This Kills Everybody&quot;">
         </picture>
       </a>
     </td>
     <td valign="top">
-      <a href="https://www.youtube.com/watch?v=VQSUiBmQkOY" target="_blank">
+      <a href="https://www.youtube.com/watch?v=tzKZ0GBqbNU" target="_blank">
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=VQSUiBmQkOY&title=Why+Scientists+Want+AI+to+Fear+Death+and+Why+That+Could+Backfire&lang=en&timestamp=1795953252&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=323">
-          <img src="https://ytcards.demolab.com/?id=VQSUiBmQkOY&title=Why+Scientists+Want+AI+to+Fear+Death+and+Why+That+Could+Backfire&lang=en&timestamp=1795953252&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=323" alt="Why Scientists Want AI to Fear Death and Why That Could Backfire" title="Why Scientists Want AI to Fear Death and Why That Could Backfire">
+          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=tzKZ0GBqbNU&title=AI+Czar+Jay+Clayton+speaks+on+responsible+development+of+artificial+intelligence+%E2%80%94+12%2F2%2F26&lang=en&timestamp=1796222358&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=1660">
+          <img src="https://ytcards.demolab.com/?id=tzKZ0GBqbNU&title=AI+Czar+Jay+Clayton+speaks+on+responsible+development+of+artificial+intelligence+%E2%80%94+12%2F2%2F26&lang=en&timestamp=1796222358&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=1660" alt="AI Czar Jay Clayton speaks on responsible development of artificial intelligence — 12/2/26" title="AI Czar Jay Clayton speaks on responsible development of artificial intelligence — 12/2/26">
         </picture>
       </a>
     </td>
     <td valign="top">
-      <a href="https://www.youtube.com/watch?v=CLn76c8ESq4" target="_blank">
+      <a href="https://www.youtube.com/watch?v=UllKnzhjBo4" target="_blank">
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=CLn76c8ESq4&title=All+AI+Concepts+in+One+Video+%28Animated%29+%7C+Zero+to+Transformers+%26+LLMs&lang=en&timestamp=1795978452&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=3381">
-          <img src="https://ytcards.demolab.com/?id=CLn76c8ESq4&title=All+AI+Concepts+in+One+Video+%28Animated%29+%7C+Zero+to+Transformers+%26+LLMs&lang=en&timestamp=1795978452&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=3381" alt="All AI Concepts in One Video (Animated) | Zero to Transformers & LLMs" title="All AI Concepts in One Video (Animated) | Zero to Transformers & LLMs">
+          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=UllKnzhjBo4&title=AI+Is+Getting+Out+of+Control%2C+Here%E2%80%99s+What+We+Can+Do+About+It+%7C+Episode+1+%7C+Future+Curious&lang=en&timestamp=1796157558&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=3210">
+          <img src="https://ytcards.demolab.com/?id=UllKnzhjBo4&title=AI+Is+Getting+Out+of+Control%2C+Here%E2%80%99s+What+We+Can+Do+About+It+%7C+Episode+1+%7C+Future+Curious&lang=en&timestamp=1796157558&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=3210" alt="AI Is Getting Out of Control, Here’s What We Can Do About It | Episode 1 | Future Curious" title="AI Is Getting Out of Control, Here’s What We Can Do About It | Episode 1 | Future Curious">
         </picture>
       </a>
     </td>
   </tr>
   <tr>
     <td valign="top">
-      <a href="https://www.youtube.com/watch?v=v6C7r98D6Eo" target="_blank">
+      <a href="https://www.youtube.com/watch?v=69lmLakvDdE" target="_blank">
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=v6C7r98D6Eo&title=If+AI+Does+the+Work%2C+What+Are+Developers+Paid+For%3F&lang=en&timestamp=1795985652&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=749">
-          <img src="https://ytcards.demolab.com/?id=v6C7r98D6Eo&title=If+AI+Does+the+Work%2C+What+Are+Developers+Paid+For%3F&lang=en&timestamp=1795985652&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=749" alt="If AI Does the Work, What Are Developers Paid For?" title="If AI Does the Work, What Are Developers Paid For?">
+          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=69lmLakvDdE&title=Danger+of+Superintelligent+AI+%7C+Lex+Fridman+Podcast+%23506&lang=en&timestamp=1796161158&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=13202">
+          <img src="https://ytcards.demolab.com/?id=69lmLakvDdE&title=Danger+of+Superintelligent+AI+%7C+Lex+Fridman+Podcast+%23506&lang=en&timestamp=1796161158&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=13202" alt="Danger of Superintelligent AI | Lex Fridman Podcast #506" title="Danger of Superintelligent AI | Lex Fridman Podcast #506">
         </picture>
       </a>
     </td>
     <td valign="top">
-      <a href="https://www.youtube.com/watch?v=LwDDgeSQbkw" target="_blank">
+      <a href="https://www.youtube.com/watch?v=a4ATpkLfNpY" target="_blank">
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=LwDDgeSQbkw&title=AI+Expert+Stuart+Russell+Explains+Basics+Of+Artificial+Intelligence+and+AGI+%7C+HTLS+2026&lang=en&timestamp=1795964052&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=323">
-          <img src="https://ytcards.demolab.com/?id=LwDDgeSQbkw&title=AI+Expert+Stuart+Russell+Explains+Basics+Of+Artificial+Intelligence+and+AGI+%7C+HTLS+2026&lang=en&timestamp=1795964052&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=323" alt="AI Expert Stuart Russell Explains Basics Of Artificial Intelligence and AGI | HTLS 2026" title="AI Expert Stuart Russell Explains Basics Of Artificial Intelligence and AGI | HTLS 2026">
+          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=a4ATpkLfNpY&title=AI+Is+WORSE+Than+We+Thought&lang=en&timestamp=1796157558&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=1437">
+          <img src="https://ytcards.demolab.com/?id=a4ATpkLfNpY&title=AI+Is+WORSE+Than+We+Thought&lang=en&timestamp=1796157558&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=1437" alt="AI Is WORSE Than We Thought" title="AI Is WORSE Than We Thought">
         </picture>
       </a>
     </td>
     <td valign="top">
-      <a href="https://www.youtube.com/watch?v=MzJrgoy-yvg" target="_blank">
+      <a href="https://www.youtube.com/watch?v=MegMTB8k3gE" target="_blank">
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=MzJrgoy-yvg&title=Bank+of+England+Financial+Crisis+Warning&lang=en&timestamp=1795967652&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=792">
-          <img src="https://ytcards.demolab.com/?id=MzJrgoy-yvg&title=Bank+of+England+Financial+Crisis+Warning&lang=en&timestamp=1795967652&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=792" alt="Bank of England Financial Crisis Warning" title="Bank of England Financial Crisis Warning">
+          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=MegMTB8k3gE&title=People+Are+Using+AI+to+Analyze+Their+Dates.+Therapists+Are+Using+It+Too.&lang=en&timestamp=1796157558&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=266">
+          <img src="https://ytcards.demolab.com/?id=MegMTB8k3gE&title=People+Are+Using+AI+to+Analyze+Their+Dates.+Therapists+Are+Using+It+Too.&lang=en&timestamp=1796157558&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=266" alt="People Are Using AI to Analyze Their Dates. Therapists Are Using It Too." title="People Are Using AI to Analyze Their Dates. Therapists Are Using It Too.">
         </picture>
       </a>
     </td>
