@@ -154,56 +154,57 @@
 
 
 
+
 <!-- BEGIN VID -->
 <table align="center">
   <tr>
     <td valign="top">
-      <a href="https://www.youtube.com/watch?v=ivRHfOZ6soM" target="_blank">
+      <a href="https://www.youtube.com/watch?v=mjE5aI_2_HY" target="_blank">
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=ivRHfOZ6soM&title=AI+Expert+WARNS%3A+%2290%25+Chance+This+Kills+Everybody%22&lang=en&timestamp=1796157558&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=1157">
-          <img src="https://ytcards.demolab.com/?id=ivRHfOZ6soM&title=AI+Expert+WARNS%3A+%2290%25+Chance+This+Kills+Everybody%22&lang=en&timestamp=1796157558&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=1157" alt="AI Expert WARNS: &quot;90% Chance This Kills Everybody&quot;" title="AI Expert WARNS: &quot;90% Chance This Kills Everybody&quot;">
+          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=mjE5aI_2_HY&title=King+Charles+brings+tech+giants+together+to+set+out+AI+principles&lang=en&timestamp=1796413101&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=452">
+          <img src="https://ytcards.demolab.com/?id=mjE5aI_2_HY&title=King+Charles+brings+tech+giants+together+to+set+out+AI+principles&lang=en&timestamp=1796413101&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=452" alt="King Charles brings tech giants together to set out AI principles" title="King Charles brings tech giants together to set out AI principles">
         </picture>
       </a>
     </td>
     <td valign="top">
-      <a href="https://www.youtube.com/watch?v=tzKZ0GBqbNU" target="_blank">
+      <a href="https://www.youtube.com/watch?v=6r3_Q-voJdY" target="_blank">
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=tzKZ0GBqbNU&title=AI+Czar+Jay+Clayton+speaks+on+responsible+development+of+artificial+intelligence+%E2%80%94+12%2F2%2F26&lang=en&timestamp=1796222358&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=1660">
-          <img src="https://ytcards.demolab.com/?id=tzKZ0GBqbNU&title=AI+Czar+Jay+Clayton+speaks+on+responsible+development+of+artificial+intelligence+%E2%80%94+12%2F2%2F26&lang=en&timestamp=1796222358&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=1660" alt="AI Czar Jay Clayton speaks on responsible development of artificial intelligence — 12/2/26" title="AI Czar Jay Clayton speaks on responsible development of artificial intelligence — 12/2/26">
+          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=6r3_Q-voJdY&title=How+2027+laws+are+targeting+artificial+intelligence&lang=en&timestamp=1796449101&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=136">
+          <img src="https://ytcards.demolab.com/?id=6r3_Q-voJdY&title=How+2027+laws+are+targeting+artificial+intelligence&lang=en&timestamp=1796449101&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=136" alt="How 2027 laws are targeting artificial intelligence" title="How 2027 laws are targeting artificial intelligence">
         </picture>
       </a>
     </td>
     <td valign="top">
-      <a href="https://www.youtube.com/watch?v=UllKnzhjBo4" target="_blank">
+      <a href="https://www.youtube.com/watch?v=XyJD123HOWg" target="_blank">
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=UllKnzhjBo4&title=AI+Is+Getting+Out+of+Control%2C+Here%E2%80%99s+What+We+Can+Do+About+It+%7C+Episode+1+%7C+Future+Curious&lang=en&timestamp=1796157558&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=3210">
-          <img src="https://ytcards.demolab.com/?id=UllKnzhjBo4&title=AI+Is+Getting+Out+of+Control%2C+Here%E2%80%99s+What+We+Can+Do+About+It+%7C+Episode+1+%7C+Future+Curious&lang=en&timestamp=1796157558&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=3210" alt="AI Is Getting Out of Control, Here’s What We Can Do About It | Episode 1 | Future Curious" title="AI Is Getting Out of Control, Here’s What We Can Do About It | Episode 1 | Future Curious">
+          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=XyJD123HOWg&title=This+director%27s+dystopian+sci-fi+film+is+AI-generated&lang=en&timestamp=1796402301&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=203">
+          <img src="https://ytcards.demolab.com/?id=XyJD123HOWg&title=This+director%27s+dystopian+sci-fi+film+is+AI-generated&lang=en&timestamp=1796402301&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=203" alt="This director's dystopian sci-fi film is AI-generated" title="This director's dystopian sci-fi film is AI-generated">
         </picture>
       </a>
     </td>
   </tr>
   <tr>
     <td valign="top">
-      <a href="https://www.youtube.com/watch?v=69lmLakvDdE" target="_blank">
+      <a href="https://www.youtube.com/watch?v=ZWkoJ-f8VSw" target="_blank">
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=69lmLakvDdE&title=Danger+of+Superintelligent+AI+%7C+Lex+Fridman+Podcast+%23506&lang=en&timestamp=1796161158&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=13202">
-          <img src="https://ytcards.demolab.com/?id=69lmLakvDdE&title=Danger+of+Superintelligent+AI+%7C+Lex+Fridman+Podcast+%23506&lang=en&timestamp=1796161158&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=13202" alt="Danger of Superintelligent AI | Lex Fridman Podcast #506" title="Danger of Superintelligent AI | Lex Fridman Podcast #506">
+          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=ZWkoJ-f8VSw&title=Nvidia+CEO+Jensen+Huang+Grilled+by+Congress+%E2%80%94+Artificial+Intelligence%2C+China+and+National+Security&lang=en&timestamp=1796431101&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=763">
+          <img src="https://ytcards.demolab.com/?id=ZWkoJ-f8VSw&title=Nvidia+CEO+Jensen+Huang+Grilled+by+Congress+%E2%80%94+Artificial+Intelligence%2C+China+and+National+Security&lang=en&timestamp=1796431101&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=763" alt="Nvidia CEO Jensen Huang Grilled by Congress — Artificial Intelligence, China and National Security" title="Nvidia CEO Jensen Huang Grilled by Congress — Artificial Intelligence, China and National Security">
         </picture>
       </a>
     </td>
     <td valign="top">
-      <a href="https://www.youtube.com/watch?v=a4ATpkLfNpY" target="_blank">
+      <a href="https://www.youtube.com/watch?v=RT_B2XCyUaA" target="_blank">
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=a4ATpkLfNpY&title=AI+Is+WORSE+Than+We+Thought&lang=en&timestamp=1796157558&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=1437">
-          <img src="https://ytcards.demolab.com/?id=a4ATpkLfNpY&title=AI+Is+WORSE+Than+We+Thought&lang=en&timestamp=1796157558&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=1437" alt="AI Is WORSE Than We Thought" title="AI Is WORSE Than We Thought">
+          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=RT_B2XCyUaA&title=I+Asked+Emma+AI+If+Artificial+Intelligence+Could+CONTROL+Humanity%21&lang=en&timestamp=1796423901&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=1122">
+          <img src="https://ytcards.demolab.com/?id=RT_B2XCyUaA&title=I+Asked+Emma+AI+If+Artificial+Intelligence+Could+CONTROL+Humanity%21&lang=en&timestamp=1796423901&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=1122" alt="I Asked Emma AI If Artificial Intelligence Could CONTROL Humanity!" title="I Asked Emma AI If Artificial Intelligence Could CONTROL Humanity!">
         </picture>
       </a>
     </td>
     <td valign="top">
-      <a href="https://www.youtube.com/watch?v=MegMTB8k3gE" target="_blank">
+      <a href="https://www.youtube.com/watch?v=A8rKEi5OOZw" target="_blank">
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=MegMTB8k3gE&title=People+Are+Using+AI+to+Analyze+Their+Dates.+Therapists+Are+Using+It+Too.&lang=en&timestamp=1796157558&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=266">
-          <img src="https://ytcards.demolab.com/?id=MegMTB8k3gE&title=People+Are+Using+AI+to+Analyze+Their+Dates.+Therapists+Are+Using+It+Too.&lang=en&timestamp=1796157558&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=266" alt="People Are Using AI to Analyze Their Dates. Therapists Are Using It Too." title="People Are Using AI to Analyze Their Dates. Therapists Are Using It Too.">
+          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=A8rKEi5OOZw&title=AI+Threatens+Digital+Security+as+Bitcoin+Crashes+and+US+Issues+Warning&lang=en&timestamp=1796391501&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=854">
+          <img src="https://ytcards.demolab.com/?id=A8rKEi5OOZw&title=AI+Threatens+Digital+Security+as+Bitcoin+Crashes+and+US+Issues+Warning&lang=en&timestamp=1796391501&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=854" alt="AI Threatens Digital Security as Bitcoin Crashes and US Issues Warning" title="AI Threatens Digital Security as Bitcoin Crashes and US Issues Warning">
         </picture>
       </a>
     </td>
